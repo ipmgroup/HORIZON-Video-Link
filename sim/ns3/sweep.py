@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Sweep the HORIZON link over modes, bands, TX powers, propagation and interference with ns-3.
 
-Runs the `horizon-link` example of the ns-3 `lr20xx` module (ipmgroup/ns-3-dev-git, branch horizon-sim)
+Runs the `horizon-link` example of the ns-3 `lr20xx` module (ipmgroup/ns-3-dev-git, branch lr20xx-sim)
 and writes:
   OUT/raw.csv      every simulated point
   OUT/range.csv    the longest distance with video loss after block FEC <= --loss-limit % per case
@@ -135,7 +135,7 @@ def main():
 
     ns3 = os.environ.get("NS3_DIR")
     if not ns3:
-        sys.exit("set NS3_DIR to the ns-3 tree with the lr20xx module (ipmgroup/ns-3-dev-git, branch horizon-sim)")
+        sys.exit("set NS3_DIR to the ns-3 tree with the lr20xx module (ipmgroup/ns-3-dev-git, branch lr20xx-sim)")
     binpath = binary(ns3)
     os.makedirs(a.out, exist_ok=True)
     if a.quick:

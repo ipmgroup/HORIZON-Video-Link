@@ -6,14 +6,15 @@ Range, packet loss, video loss after block FEC and goodput of the HORIZON link f
 The radio model is the `lr20xx` module, proposed for ns-3 in
 [nsnam/ns-3-dev!3163](https://gitlab.com/nsnam/ns-3-dev/-/merge_requests/3163) (upstream ns-3 has no
 FLRC and no LR20xx model), on top of the spherical-earth path loss of
-[!3161](https://gitlab.com/nsnam/ns-3-dev/-/merge_requests/3161). The branch `horizon-sim` of
-[ipmgroup/ns-3-dev-git](https://github.com/ipmgroup/ns-3-dev-git) carries both plus the HORIZON
-example `horizon-link`. Model details and limits: `src/lr20xx/doc/lr20xx.rst` there.
+[!3161](https://gitlab.com/nsnam/ns-3-dev/-/merge_requests/3161). The branch `lr20xx-sim` of
+[ipmgroup/ns-3-dev-git](https://github.com/ipmgroup/ns-3-dev-git) carries both plus the project
+examples (`horizon-link` here); it is the one ns-3 source for all LR20xx link simulations. Model
+details and limits: `src/lr20xx/doc/lr20xx.rst` there.
 
 ## Run
 
 ```sh
-git clone -b horizon-sim https://github.com/ipmgroup/ns-3-dev-git.git ns-3-dev
+git clone -b lr20xx-sim https://github.com/ipmgroup/ns-3-dev-git.git ns-3-dev
 cd ns-3-dev
 ./ns3 configure -d optimized --enable-examples --enable-tests \
     --enable-modules=lr20xx,propagation,mobility,network,core
